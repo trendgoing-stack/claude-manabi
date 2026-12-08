@@ -1,0 +1,20 @@
+# Cloudflare に公開しないファイル（書き方は .gitignore と同じ）
+.git
+.github
+.claude
+.wrangler
+.gitignore
+.gitattributes
+.assetsignore
+.nojekyll
+.DS_Store
+Thumbs.db
+node_modules
+*.log
+*.md
+package.json
+wrangler.jsonc
+work
+# tools は開発用。ただし ?fixture=1 の表示確認で使うデータは公開する
+tools/*
+!tools/fixture
