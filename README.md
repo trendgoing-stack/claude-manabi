@@ -2,7 +2,7 @@
 
 Claude アプリ（Web・デスクトップ・モバイル）と Claude Code の機能を、章立ての解説・確認クイズ・暗記カード・辞典・用語集・「やってみよう」課題で学ぶ、自分用の学習アプリ（PWA）です。
 
-公開URL：https://trendgoing-stack.github.io/claude-manabi/
+公開URL：https://claude-manabi.trend-going.workers.dev/
 
 > **非公式の学習アプリです。Anthropic社とは関係ありません。正確な仕様は公式ドキュメントを参照してください。**
 >
