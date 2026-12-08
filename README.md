@@ -56,13 +56,19 @@ node tools/validate.mjs
 2. JS や CSS のファイルを足したら、`sw.js` の `APP_SHELL` にも足す
 3. **バージョンを上げる**：`data/meta.json` の `dataVersion` と `sw.js` の `VERSION` を同じ値にする（`YYYY.MM.DD-n`。同じ日の2回目は `-2`）。データだけを変えたときも両方を上げる
 4. `node tools/validate.mjs` を通す
-5. コミットして `main` に push する。GitHub Pages に反映され、アプリを開くと「更新があります（タップで再読み込み）」が出る（クイズの出題中は出ない）
+5. コミットして `main` に push する。Cloudflare に反映され、アプリを開くと「更新があります（タップで再読み込み）」が出る（クイズの出題中は出ない）
 
-### 公開の手順（最初の1回）
+### 公開（Cloudflare Workers）
 
-1. GitHub に公開リポジトリを作り、`main` に push する
-2. リポジトリの Settings → Pages で、Source を「Deploy from a branch」、Branch を `main`・`/ (root)` にする
-3. `https://<ユーザー名>.github.io/<リポジトリ名>/` で開けることを確かめる（manifest・Service Worker のパスはすべて相対なので、URL の下の階層でも動く）
+公開先は https://claude-manabi.trend-going.workers.dev/ です。Cloudflare Workers（静的アセット）で公開していて、`main` に push すると自動で反映されます。
+
+最初の設定（1回だけ）：
+
+1. Cloudflare の「Workers & Pages」で GitHub のリポジトリを接続する（デプロイコマンドは `npx wrangler deploy`）
+2. Worker の「ドメイン」で、workers.dev の「プロダクション」を有効にする
+3. GitHub App「Cloudflare Workers and Pages」の Repository access に、このリポジトリが含まれていることを確かめる
+
+設定は `wrangler.jsonc`、公開しないファイルは `.assetsignore` に書いています。
 
 ### 情報の鮮度の点検
 

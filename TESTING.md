@@ -1,8 +1,8 @@
 # TESTING.md — 実機確認のチェックリスト
 
-iPhone ではクリップボードと Service Worker に HTTPS が必要なので、確認は GitHub Pages（`https://trendgoing-stack.github.io/claude-manabi/`）で行う。push の前に `node tools/validate.mjs` を通す。
+iPhone ではクリップボードと Service Worker に HTTPS が必要なので、確認は公開 URL（`https://claude-manabi.trend-going.workers.dev/`）で行う。push の前に `node tools/validate.mjs` を通す。
 
-テストデータ：URL に `?fixture=1` を付けると、`tools/fixture/data/` の表示確認用データ（第99章）を読む。確認日が古い節（99.2）、未確認の節（99.3）、全種類の図・コード・注意書きが入っている。例：`https://trendgoing-stack.github.io/claude-manabi/?fixture=1#/learn/c99/c99-01`
+テストデータ：URL に `?fixture=1` を付けると、`tools/fixture/data/` の表示確認用データ（第99章）を読む。確認日が古い節（99.2）、未確認の節（99.3）、全種類の図・コード・注意書きが入っている。例：`https://claude-manabi.trend-going.workers.dev/?fixture=1#/learn/c99/c99-01`
 
 各項目は「Safari で開く」「ホーム画面から起動」の両方で確認する。
 

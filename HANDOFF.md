@@ -11,7 +11,7 @@
 | 3 辞典と定着 | 完了（2026-10-13） |
 | 4 仕上げ（PWA・設定・公開） | **完了・ユーザーの実機確認待ち**（TESTING.md） |
 
-- リポジトリ：https://github.com/trendgoing-stack/claude-manabi （公開・main）。GitHub Pages：https://trendgoing-stack.github.io/claude-manabi/
+- リポジトリ：https://github.com/trendgoing-stack/claude-manabi （公開・main）。公開先（Cloudflare Workers。2026-12-08 に GitHub Pages から移行）：https://claude-manabi.trend-going.workers.dev/
 - 合意事項（2026-10-12、PLAN.md の 7 節）：章立ては19章案、出典は日本語版リンク・英語版で照合、`/help` は一度だけユーザーに出力を貼ってもらう（**まだもらっていない**。スラッシュコマンドは commands.md と照合済み。もらえたら辞典 slash と突き合わせる）
 
 ## 1. できているもの
